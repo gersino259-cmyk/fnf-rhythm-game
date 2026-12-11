@@ -4,6 +4,7 @@ const scoreEl = document.getElementById("score");
 const comboEl = document.getElementById("combo");
 const judgementEl = document.getElementById("judgement");
 const healthFill = document.getElementById("healthFill");
+const playerCharacter = document.getElementById("playerCharacter");
 
 const keyMap = ["ArrowLeft", "ArrowDown", "ArrowUp", "ArrowRight"];
 const keyAlternatives = ["d", "f", "j", "k"];
@@ -146,6 +147,10 @@ function hitLane(lane) {
   const elapsed = (performance.now() - startTime) / 1000;
   lanes[lane].classList.add("hit");
   setTimeout(() => lanes[lane].classList.remove("hit"), 90);
+  playerCharacter.classList.remove("hit");
+  void playerCharacter.offsetWidth;
+  playerCharacter.classList.add("hit");
+  setTimeout(() => playerCharacter.classList.remove("hit"), 150);
 
   let closest = null;
   let closestDistance = Infinity;
