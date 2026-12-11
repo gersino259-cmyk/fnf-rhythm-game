@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%2337dafa' d='M32 4l28 28-28 28L4 32z'/%3E%3C/svg%3E" />
+    <title>Neon Rhythm</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game" id="game">
+      <header class="hud">
+        <div class="stat">
+          <span>Score</span>
+          <strong id="score">000000</strong>
+        </div>
+        <div class="health" aria-label="Gezondheid">
+          <span class="health-player">JOU</span>
+          <div class="health-track"><div class="health-fill" id="healthFill"></div></div>
+          <span class="health-rival">RIVAAL</span>
+        </div>
+        <div class="stat stat-right">
+          <span>Combo</span>
+          <strong id="combo">0</strong>
+        </div>
+      </header>
+
+      <section class="stage" aria-label="Rhythmgame">
+        <div class="judgement" id="judgement">READY?</div>
+        <div class="lanes" id="lanes">
+          <div class="lane" data-lane="0"><span class="key">←</span></div>
+          <div class="lane" data-lane="1"><span class="key">↓</span></div>
+          <div class="lane" data-lane="2"><span class="key">↑</span></div>
+          <div class="lane" data-lane="3"><span class="key">→</span></div>
+        </div>
+      </section>
+
+      <button class="start-button" id="startButton">Start lied</button>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
